@@ -1,0 +1,33 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+out/
+.remotion/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# User media & rendered exports
+uploads/*
+!uploads/.gitkeep
+renders/*
+!renders/.gitkeep
+*.mp4
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.flac
+
+# Environment & logs
+.env
+.env.local
+.env.*.local
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
