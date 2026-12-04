@@ -1,0 +1,38 @@
+{
+  "name": "code-lyric-studio",
+  "version": "1.0.0",
+  "description": "Local Web Studio for generating kinetic TypeScript code-typing lyric videos with Remotion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "build": "vite build",
+    "start": "tsx server/index.ts --prod",
+    "typecheck": "tsc --noEmit",
+    "remotion:ensure": "remotion browser ensure"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.400",
+    "@remotion/cli": "^4.0.400",
+    "@remotion/google-fonts": "^4.0.400",
+    "@remotion/media": "^4.0.400",
+    "@remotion/player": "^4.0.400",
+    "@remotion/renderer": "^4.0.400",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "multer": "^2.0.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.400"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/multer": "^2.0.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.2",
+    "vite": "^6.3.5"
+  }
+}
